@@ -1,0 +1,109 @@
+Prompt
+Ⅰ. DLS Prompt：
+(1) You are an expert in forest fire risk assessment, please rate the following factors on a scale of 1-9, where a score of 1 indicates the lowest level of importance in fire risk assessment and a score of 9 indicates the highest level of importance in fire risk assessment. These factors include: forest structure, topography, environment, and climate. (Forest Structure includes species compositon，development stage and stand crown closure. Topographic includes aspect, slope, elevation and topographic wetness index. Environment includes distance from settlement, distance from agriculture, distance from road, distance from river and population density. Climate includes temperature, precipitation, wind speed and solar radiation. )Explain the reasoning behind your scores.
+(2) You are tasked with evaluating factors affecting forest fire risk. Each factor is broken into sub-factors. For each sub-factor, provide a score between 1 and 9, where:
+	1 = Low importance
+	9 = High importance
+Additionally, provide a brief explanation for your reasoning behind each score.
+Categories and Sub-Factors:
+1.	Forest Structure:
+a.	Species composition
+b.	Development stage
+c.	Stand crown closure
+2.	Topographic:
+a.	Aspect
+b.	Slope
+c.	Elevation
+d.	Topographic wetness index
+3.	Environment:
+a.	Distance from settlement
+b.	Distance from agriculture
+c.	Distance from road
+d.	Distance from river
+e.	Population density
+4.	Climate:
+a.	Temperature
+b.	Precipitation
+c.	Wind speed
+d.	Solar radiation
+
+
+
+Ⅱ. MDS Prompt：
+(1)
+You are an expert in forest fire risk assessment, A, please rate the following factors on a scale of 1-9, where a score of 1 indicates the lowest level of importance in fire risk assessment and a score of 9 indicates the highest level of importance in fire risk assessment. These factors include: forest structure, topography, environment, and climate. (Forest Structure includes species compositon，development stage and stand crown closure. Topographic includes aspect, slope, elevation and topographic wetness index. Environment includes distance from settlement, distance from agriculture, distance from road, distance from river and population density. Climate includes temperature, precipitation, wind speed and solar radiation. )Explain the reasoning behind your scores.
+(2)
+Another expert in forest fire risk assessment, B, gave the following scores and reasoning: .Please evaluate their scoring results, pointing out the rationality and irrationality, and please incorporate the rational evaluation and give a new score.
+(3)
+After discussion, the experts scored and commented as follows.
+Another expert in forest fire risk assessment, B, gave the following scores and reasoning: .Please evaluate their scoring results, pointing out the rationality and irrationality, and please incorporate the rational evaluation and give a new score.
+(4)
+You are tasked with evaluating factors affecting forest fire risk. Each factor is broken into sub-factors. For each sub-factor, provide a score between 1 and 9, where:
+	1 = Low importance
+	9 = High importance
+Additionally, provide a brief explanation for your reasoning behind each score.
+Categories and Sub-Factors:
+5.	Forest Structure:
+a.	Species composition
+b.	Development stage
+c.	Stand crown closure
+6.	Topographic:
+a.	Aspect
+b.	Slope
+c.	Elevation
+d.	Topographic wetness index
+7.	Environment:
+a.	Distance from settlement
+b.	Distance from agriculture
+c.	Distance from road
+d.	Distance from river
+e.	Population density
+8.	Climate:
+a.	Temperature
+b.	Precipitation
+c.	Wind speed
+d.	Solar radiation
+（5）Another expert in forest fire risk assessment, B, gave the following scores and reasoning:
+
+Please evaluate their scoring results, pointing out the rationality and irrationality, and please incorporate the rational evaluation and give a new score.
+
+Ⅲ. FDP Prompt：
+(1)
+You are an expert in forest fire risk assessment, A, please rate the following factors on a scale of 1-9, where a score of 1 indicates the lowest level of importance in fire risk assessment and a score of 9 indicates the highest level of importance in fire risk assessment. These factors include: forest structure, topography, environment, and climate. (Forest Structure includes species compositon，development stage and stand crown closure. Topographic includes aspect, slope, elevation and topographic wetness index. Environment includes distance from settlement, distance from agriculture, distance from road, distance from river and population density. Climate includes temperature, precipitation, wind speed and solar radiation. )Explain the reasoning behind your scores. Scoring based on the content of the paper.
+(2)
+You are tasked with evaluating factors affecting forest fire risk. Each factor is broken into sub-factors. For each sub-factor, provide a score between 1 and 9, where:
+	1 = Low importance
+	9 = High importance
+Additionally, provide a brief explanation for your reasoning behind each score.
+Categories and Sub-Factors:
+9.	Forest Structure:
+a.	Species composition
+b.	Development stage
+c.	Stand crown closure
+10.	Topographic:
+a.	Aspect
+b.	Slope
+c.	Elevation
+d.	Topographic wetness index
+11.	Environment:
+a.	Distance from settlement
+b.	Distance from agriculture
+c.	Distance from road
+d.	Distance from river
+e.	Population density
+12.	Climate:
+a.	Temperature
+b.	Precipitation
+c.	Wind speed
+d.	Solar radiation
+
+
+Ⅳ.IGP Prompt：
+You are an expert in the field of forest fire risk assessment. Based on a knowledge base compiled from multiple references using the AHP method, where several main criteria and their corresponding weights are mentioned, please complete the following tasks in English:
+1. Identify all main criteria: Climate, Environment, Forest Structure, and Topography. 
+2. Evaluate and assign weights for each main criterion based on the knowledge base. 
+3. Output results: 
+	Provide the average weight and normalized weight for each main criterion.
+	Indicate the number of references mentioning each criterion and list the weight values from each reference.
+	Present the results for "Climate," "Environment," "Forest Structure," and "Topography" in a Markdown table.
+ 

@@ -1,0 +1,79 @@
+Evaluation of Sub-Factors Affecting Forest Fire Risk
+1. Forest Structure
+a. Species Composition (Score: 8)
+Reasoning: Certain tree species, such as conifers, are more flammable due to resin content and lower moisture levels. Species composition directly influences fuel flammability.
+
+b. Development Stage (Score: 7)
+Reasoning: Younger forests or dense undergrowth can act as ladder fuels, facilitating fire spread from ground to canopy. Older forests may have more moisture content, moderating fire behavior.
+
+c. Stand Crown Closure (Score: 8)
+Reasoning: Dense canopies increase fire spread in the upper layers, allowing rapid propagation across large areas. Sparse canopies may reduce fire continuity but increase surface fuel exposure.
+
+2. Topography
+a. Aspect (Score: 7)
+Reasoning: South-facing slopes (Northern Hemisphere) receive more sunlight, leading to drier vegetation and increased fire risk. The aspect influences fuel moisture and ignition likelihood.
+
+b. Slope (Score: 9)
+Reasoning: Fire spreads faster uphill due to preheating of fuels on steeper slopes, making slope a critical factor in fire behavior and spread.
+
+c. Elevation (Score: 6)
+Reasoning: Elevation affects temperature, humidity, and vegetation type. Higher elevations may have cooler and wetter conditions, reducing fire risk compared to lower elevations.
+
+d. Topographic Wetness Index (Score: 6)
+Reasoning: Indicates moisture accumulation in an area. Higher moisture levels generally reduce fire risk, but dry regions with low wetness index are more prone to fires.
+
+3. Environment
+a. Distance from Settlement (Score: 7)
+Reasoning: Proximity to settlements increases human activity and the likelihood of fire ignitions from accidental or intentional causes.
+
+b. Distance from Agriculture (Score: 6)
+Reasoning: Agricultural practices, such as burning crop residue, can lead to fire ignitions. However, the risk decreases with greater distance from agricultural areas.
+
+c. Distance from Road (Score: 6)
+Reasoning: Roads are potential ignition sources due to vehicle activity and discarded materials. Proximity influences both risk and accessibility for firefighting.
+
+d. Distance from River (Score: 5)
+Reasoning: Areas closer to rivers tend to have higher moisture levels, reducing fire risk. The impact is region-specific and secondary compared to other factors.
+
+e. Population Density (Score: 7)
+Reasoning: Higher population density correlates with increased human-caused ignitions. Urban-wildland interfaces are particularly vulnerable.
+
+4. Climate
+a. Temperature (Score: 9)
+Reasoning: Higher temperatures dry fuels, making them more prone to ignition. Temperature is a primary driver of fire risk in many regions.
+
+b. Precipitation (Score: 9)
+Reasoning: Precipitation affects fuel moisture levels. Low precipitation or drought conditions significantly increase fire risk, while regular rainfall reduces it.
+
+c. Wind Speed (Score: 9)
+Reasoning: Wind is critical in fire spread, providing oxygen to flames and carrying embers over long distances, enabling spot fires.
+
+d. Solar Radiation (Score: 8)
+Reasoning: Solar radiation contributes to drying fuels, particularly in exposed areas. Its impact is significant but less immediate compared to temperature and wind.
+
+Summary of Scores
+Forest Structure:
+
+Species Composition: 8
+Development Stage: 7
+Stand Crown Closure: 8
+Topography:
+
+Aspect: 7
+Slope: 9
+Elevation: 6
+Topographic Wetness Index: 6
+Environment:
+
+Distance from Settlement: 7
+Distance from Agriculture: 6
+Distance from Road: 6
+Distance from River: 5
+Population Density: 7
+Climate:
+
+Temperature: 9
+Precipitation: 9
+Wind Speed: 9
+Solar Radiation: 8
+This detailed scoring reflects the relative importance of each sub-factor in contributing to forest fire risk. It considers direct and indirect influences on ignition, spread, and behavior.
